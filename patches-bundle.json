@@ -1,7 +1,7 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-30T11:51:37",
+  "description": "## 1.0.0-dev.1 (2026-12-30)\n\n### ✨ New Features\n\n* Add Skip ads patch for Harvest King ([4795d60](https://github.com/yohanim/yohanim-patches/commit/4795d60ab2d280171fce9de5966292058a2cd084))",
+  "download_url": "https://github.com/yohanim/yohanim-patches/releases/download/v1.0.0-dev.1/patches-1.0.0-dev.1.mpp",
   "signature_download_url": "",
-  "version": ""
+  "version": "1.0.0-dev.1"
 }
